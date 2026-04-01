@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DK+Uloopet+Guides&display=swap');
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --animate-appearance: appearance 2s ease-out forwards;
+  --animate-heart: heart 3s ease infinite;
+}
+body {
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Playwrite DK Uloopet Guides', cursive;
+}
+@keyframes appearance {
+  0% {
+    transform: translate(30px, 30px);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+}
+@keyframes heart {
+  0% {
+    stroke: purple;
+  }
+  35% {
+    stroke: blue;
+  }
+  70% {
+    stroke: pink;
+  }
+  100% {
+    stroke: purple;
+  }
+}
