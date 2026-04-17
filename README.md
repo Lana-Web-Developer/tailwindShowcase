@@ -1,7 +1,32 @@
+# Tailwind Showcase
+Пет-проект, демонстрирующий навыки работы с современным фронтенд-стеком: React, Tailwind и Vite.
+
+## О проекте
+Это одностраничное приложение (SPA), полностью построенное на React и Tailwind CSS.  
+Данный проект - шоукейсом готовых UI-компонентов и демонстрирует, как быстро и красиво можно создавать интерфейсы с помощью utility-first подхода.
+
+## Скриншоты
+1. Главный экран ![Главный_экран](screenshots/Главный_экран.png);
+2. Для планшета![Для_планшета](screenshots/Для_планшета.png);
+3. Для телефона ![Для_телефона](screenshots/Для_телефона.png);
+
+## Использованные технологии
+- React (функциональные компоненты, хуки);
+- Tailwind CSS (utility-first подход, кастомная конфигурация);
+- Vite — быстрый dev-сервер и сборка;
+- ESLint + современная конфигурация;
+- Полностью адаптивный дизайн (mobile-first-tailwind);
+
+## Основные возможности проекта
+
+- Демонстрация готовых UI-компонентов (кнопки, навигация и др.);
+- Полноценное SPA-приложение на React;
+- Быстрая разработка через Vite;
+- Современный Tailwind-конфиг с кастомными цветами и шрифтами;
+- Полная адаптивность на всех устройствах;
+
 # React + Vite
-
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
 Currently, two official plugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
